@@ -1,0 +1,26 @@
+[
+  {
+    "image": "project1-image.jpg",
+    "title": "Medical Inventory",
+    "description": "High-performance inventory system using B-Trees for efficient logarithmic-time search, insertion, and deletion of medication records.",
+    "tags": ["C", "Data Structures", "B-Tree"],
+    "demoLink": null,
+    "sourceLink": "https://github.com/GeethaNarapareddygari/PharmacyInventoryManagementSystem"
+  },
+  {
+    "image": "project2-image.jpg",
+    "title": "Students Notes Portal",
+    "description": "A clean, user-friendly, and responsive UI allowing students to easily upload, browse, and download notes.",
+    "tags": ["JavaScript", "HTML", "CSS"],
+    "demoLink": null,
+    "sourceLink": "https://github.com/VinayakAllada/NOTEBOOK"
+  },
+  {
+    "image": "project3-image.jpg",
+    "title": "Dynamic Heap Management",
+    "description": "Implementation of a heap management scheme using First Fit and Buddy System techniques to manage memory blocks.",
+    "tags": ["C", "Data Structures"],
+    "demoLink": null,
+    "sourceLink": "https://github.com/GeethaNarapareddygari/Dynamic-Heap-Management-Using-Buddy-System"
+  }
+]
